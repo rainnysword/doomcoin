@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DOOM COIN. Hold. Survive. Moon.</title>
+<meta name="claude:search" content="Landing page for DOOM Coin ($DOOM), a meme coin starring a hooded Shiba Inu holding a molten orb in a burning ruined world. Motto: Hold, Survive, Moon. Features a live survival counter, a hold-time rank meter, a three-phase roadmap, tokenomics, how to buy and community links. Lava red, ember orange and gold styling, apocalypse doge meme aesthetic.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bricolage+Grotesque:wght@400;600&display=swap">
+<style>
+:root{--bg:#F6E9DD;--ink:#26090A;--card:#FFF5EA;--mute:#6B3F36;--line:#26090A;--fire:#D8340F;--gold:#9A6A00;--btn:#D8340F;--btnink:#FFF5EA;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160504;--ink:#FBE9D2;--card:#240B08;--mute:#C79A86;--line:#5A2216;--fire:#FF5A25;--gold:#F4B833;--btn:#F4B833;--btnink:#2A0B05}}
+:root[data-theme="dark"]{--bg:#160504;--ink:#FBE9D2;--card:#240B08;--mute:#C79A86;--line:#5A2216;--fire:#FF5A25;--gold:#F4B833;--btn:#F4B833;--btnink:#2A0B05}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;font-size:17px}
+.w{max-width:1000px;margin:0 auto;padding:0 22px}
+.s{font-family:"Alfa Slab One",Impact,Georgia,serif;font-weight:400;line-height:1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:22px;color:var(--gold)}
+.logo img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold)}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px;font-weight:600}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.art{position:relative;margin:6px 0 0;border-radius:18px;overflow:hidden;border:2px solid var(--line)}
+.art img{display:block;width:100%;height:auto}
+h1{font-size:clamp(46px,11vw,112px);letter-spacing:-.01em;margin:34px 0 12px}
+h1 b{color:var(--fire);font-weight:400}
+h2{font-size:clamp(30px,5.5vw,48px);margin:0 0 12px;color:var(--gold)}
+p{margin:0 0 14px;max-width:58ch}
+.lead{font-size:21px;color:var(--mute)}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);font:inherit;font-weight:600;padding:15px 28px;border:0;border-radius:8px;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:8px}
+@media(max-width:520px){.btn.alt{margin:10px 0 0}}
+.ca{display:flex;gap:10px;align-items:center;margin:24px 0 0;background:var(--card);border:1px dashed var(--gold);border-radius:10px;padding:10px 14px;font-size:14px;flex-wrap:wrap}
+.ca code{flex:1;min-width:180px;word-break:break-all}
+.ca button{background:none;border:1.5px solid var(--gold);color:var(--ink);font:inherit;font-size:13px;padding:6px 12px;border-radius:6px;cursor:pointer}
+section{padding:56px 0 0;margin-top:52px;border-top:2px solid var(--line)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:560px;margin-top:18px}
+.count div{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px 6px;text-align:center}
+.count b{display:block;font-size:clamp(30px,7vw,46px);color:var(--fire)}
+.count span{font-size:13px;color:var(--mute)}
+label{display:block;font-weight:600;margin:0 0 8px}
+input[type=range]{width:100%;accent-color:var(--fire)}
+.rank{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:20px;margin-top:16px}
+.rank .s{font-size:clamp(28px,6vw,42px);color:var(--gold)}
+.rank p{margin:8px 0 0;color:var(--mute)}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:20px}
+.panel h3{margin:0 0 10px;font-size:28px;color:var(--fire)}
+.panel ul{margin:0;padding-left:18px;color:var(--mute)}
+.panel li{margin-bottom:6px}
+.tok{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:20px}
+.tok .panel .s{font-size:38px;color:var(--gold);display:block;margin-bottom:4px}
+.tok p{font-size:15px;color:var(--mute);margin:0}
+ol{padding-left:22px;max-width:56ch}ol li{margin-bottom:10px}
+footer{padding:40px 0 50px;font-size:13px;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><span class="logo s"><img src="face.webp" alt="">DOOM</span><div><a href="#survive">Survive</a><a href="#roadmap">Roadmap</a><a href="#buy">Buy</a></div></nav>
+
+<div class="art"><img src="hero.webp" alt="DOOM Coin: a hooded Shiba Inu with glowing red eyes holding a molten orb, set inside a gold coin reading Hold, Survive, Moon"></div>
+
+<header>
+<h1 class="s">Hold. Survive. <b>Moon.</b></h1>
+<p class="lead">The world burned. The doge held. $DOOM is the coin for anyone who’s still standing in the ashes.</p>
+<a class="btn" href="#buy">Buy $DOOM</a><a class="btn alt" href="#survive">How long can you hold?</a>
+<div class="ca"><span>Contract</span><code id="ca">Revealed at launch</code><button id="cp" type="button">Copy</button></div>
+</header>
+
+<section id="survive">
+<h2 class="s">Time survived</h2>
+<p>Counting since the first block of the apocalypse.</p>
+<div class="count" aria-live="off"><div><b id="d">0</b><span>days</span></div><div><b id="h">0</b><span>hours</span></div><div><b id="m">0</b><span>min</span></div><div><b id="sc">0</b><span>sec</span></div></div>
+
+<div class="rank">
+<label for="hold">Your plan: hold for <span id="hv">30</span> days</label>
+<input type="range" id="hold" min="1" max="365" value="30">
+<div class="s" id="rk"></div>
+<p id="rt"></p>
+</div>
+</section>
+
+<section id="roadmap">
+<h2 class="s">The road out of the ashes</h2>
+<div class="road">
+<div class="panel"><h3 class="s">1. Hold</h3><ul><li>Launch the coin</li><li>Open the community camp</li><li>First 1,000 holders</li></ul></div>
+<div class="panel"><h3 class="s">2. Survive</h3><ul><li>Meme war on every timeline</li><li>Tracker listings</li><li>10,000 holders</li></ul></div>
+<div class="panel"><h3 class="s">3. Moon</h3><ul><li>Exchange listings</li><li>Doom merch drop</li><li>The big orb reveal</li></ul></div>
+</div>
+</section>
+
+<section id="tokenomics">
+<h2 class="s">Tokenomics</h2>
+<p>Placeholder figures. Edit before launch.</p>
+<div class="tok">
+<div class="panel"><span class="s">1B</span><p>total supply</p></div>
+<div class="panel"><span class="s">0%</span><p>buy and sell tax</p></div>
+<div class="panel"><span class="s">100%</span><p>into the liquidity pool</p></div>
+<div class="panel"><span class="s">Burned</span><p>liquidity tokens, gone for good</p></div>
+</div>
+</section>
+
+<section id="buy">
+<h2 class="s">How to buy</h2>
+<ol>
+<li>Set up a crypto wallet and fund it.</li>
+<li>Open a DEX and paste the contract address from this page.</li>
+<li>Swap for $DOOM and hold on tight.</li>
+</ol>
+<p><a class="btn" href="#">Join the Telegram</a><a class="btn alt" href="#">Follow on X</a></p>
+</section>
+
+<footer>$DOOM is a meme coin. Not financial advice.</footer>
+</div>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var L=new Date("2026-12-19T00:00:00Z").getTime();
+function tick(){var t=Math.max(0,Math.floor((Date.now()-L)/1000));
+$("d").textContent=Math.floor(t/86400);$("h").textContent=Math.floor(t%86400/3600);$("m").textContent=Math.floor(t%3600/60);$("sc").textContent=t%60}
+tick();setInterval(tick,1000);
+var R=[[1,"Paper Hands","Flinched at the first fireball."],[14,"Ash Walker","You’ve seen some things. Keep walking."],[60,"Ember Keeper","Still holding while the sky burns."],[150,"Lava Lord","The orb answers to you now."],[300,"Doom Itself","You are the apocalypse."]];
+function rank(){var v=+$("hold").value,r=R[0];$("hv").textContent=v;
+R.forEach(function(x){if(v>=x[0])r=x});$("rk").textContent=r[1];$("rt").textContent=r[2]}
+$("hold").addEventListener("input",rank);rank();
+$("cp").onclick=function(){var b=this;try{navigator.clipboard.writeText($("ca").textContent).then(function(){b.textContent="Copied"},function(){b.textContent="Select it"})}catch(e){b.textContent="Select it"}setTimeout(function(){b.textContent="Copy"},1500)};
+</script>
+</body>
+</html>
